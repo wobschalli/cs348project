@@ -65,5 +65,5 @@ gem "phlexy_ui", "~> 0.3.1"
 
 gem "ransack", "~> 4.4"
 
-gem "phlexible", "~> 3.3"
+gem "phlexible", "~> 3.4"
 gem "phlex-icons", "~> 2.56"
